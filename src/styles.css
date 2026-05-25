@@ -1,0 +1,211 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #09090b;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+select,
+input {
+  width: 100%;
+  border: 1px solid #3f3f46;
+  border-radius: 6px;
+  background: #18181b;
+  color: #f4f4f5;
+  padding: 0.55rem 0.65rem;
+  outline: none;
+}
+
+select:focus,
+input:focus,
+textarea:focus {
+  border-color: #34d399;
+  box-shadow: 0 0 0 2px rgb(52 211 153 / 0.2);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 280px minmax(360px, 1fr) 420px;
+  height: 100%;
+}
+
+.panel {
+  padding: 1.25rem;
+  background: #0f0f11;
+}
+
+.sidebar-panel {
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.tool-section {
+  margin-bottom: 1.25rem;
+}
+
+.tool-section h2 {
+  margin: 0 0 0.6rem;
+  color: #a1a1aa;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.icon-button {
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid #3f3f46;
+  border-radius: 6px;
+  background: #18181b;
+  color: #f4f4f5;
+}
+
+.icon-button:hover,
+.command-button:hover {
+  border-color: #34d399;
+  background: #1f2933;
+}
+
+.swatch {
+  min-height: 34px;
+  border: 1px solid #52525b;
+  border-radius: 6px;
+}
+
+.command-button {
+  display: inline-flex;
+  min-height: 38px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+  border: 1px solid #3f3f46;
+  border-radius: 6px;
+  background: #18181b;
+  color: #f4f4f5;
+}
+
+.template-list {
+  display: grid;
+  gap: 0.45rem;
+  margin-top: 0.6rem;
+}
+
+.template-button {
+  display: block;
+  width: 100%;
+  border: 1px solid #27272a;
+  border-radius: 6px;
+  background: #18181b;
+  color: #f4f4f5;
+  padding: 0.55rem 0.65rem;
+  text-align: left;
+}
+
+.template-button:hover {
+  border-color: #34d399;
+  background: #1f2933;
+}
+
+.template-button span,
+.template-button small {
+  display: block;
+}
+
+.template-button span {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.template-button small {
+  margin-top: 0.2rem;
+  color: #a1a1aa;
+  font-size: 0.74rem;
+  line-height: 1.25;
+}
+
+.editor {
+  min-height: 0;
+  flex: 1;
+  resize: none;
+  border: 0;
+  border-radius: 0;
+  background: #09090b;
+  color: #f4f4f5;
+  padding: 1.5rem;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 16px;
+  line-height: 1.65;
+  outline: none;
+}
+
+.book-page {
+  border: 1px solid #3f3f46;
+  border-radius: 8px;
+  background: #d8c49a;
+  color: #1d1710;
+  padding: 1rem;
+}
+
+.minecraft-lines {
+  min-height: 238px;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 13px;
+  line-height: 17px;
+}
+
+.minecraft-line {
+  min-height: 17px;
+  white-space: pre;
+}
+
+.debug-block {
+  max-height: 290px;
+  overflow: auto;
+  border: 1px solid #27272a;
+  border-radius: 8px;
+  background: #09090b;
+  color: #d4d4d8;
+  padding: 0.8rem;
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 1120px) {
+  main {
+    overflow: auto;
+  }
+
+  .app-shell {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 100%;
+  }
+
+  .editor {
+    min-height: 420px;
+  }
+}
